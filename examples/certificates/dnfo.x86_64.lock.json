@@ -57,17 +57,17 @@
     },
     {
       "name":"coreutils-common",
-      "version":"9.5-8.0.1.el10_2.1",
+      "version":"9.5-14.0.1.el10_3",
       "arch":"x86_64",
-      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/coreutils-common-9.5-8.0.1.el10_2.1.x86_64.rpm",
-      "integrity":"sha256-9K5C1SSlQuX6H\/ai7NVXa9BRXlnLFksmQrUISBBMnjM="
+      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/coreutils-common-9.5-14.0.1.el10_3.x86_64.rpm",
+      "integrity":"sha256-0VCOffGvH3EViFJFY9LArXl91PZ87LrJJphpasgVuUo="
     },
     {
       "name":"libgcc",
-      "version":"14.3.1-4.4.0.1.el10",
+      "version":"14.4.1-3.0.1.el10",
       "arch":"x86_64",
-      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/libgcc-14.3.1-4.4.0.1.el10.x86_64.rpm",
-      "integrity":"sha256-Ait6CEllQP2FkTtT9o1JjhjXPY9MGe9yAZ\/LzxzzKek=",
+      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/libgcc-14.4.1-3.0.1.el10.x86_64.rpm",
+      "integrity":"sha256-UwJ3pcqJHa9t1PzVqSsbTkM8H9Eym9\/pIu3IPx19Qiw=",
       "post_install_script":true
     },
     {
@@ -86,10 +86,10 @@
     },
     {
       "name":"redhat-release",
-      "version":"3:10.2-16.0.1.el10",
+      "version":"3:10.3-15.0.1.el10",
       "arch":"x86_64",
-      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/redhat-release-10.2-16.0.1.el10.x86_64.rpm",
-      "integrity":"sha256-5BlPlIj2Wqh5Q21akLZTfU2Vb2RgnI9fkCi6jqY3qNw="
+      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/redhat-release-10.3-15.0.1.el10.x86_64.rpm",
+      "integrity":"sha256-q8Wn2eBlWLCitwPR3Wmk8sSEAsLzeU71rOqFEf\/Zveo="
     },
     {
       "name":"alternatives",
@@ -107,10 +107,10 @@
     },
     {
       "name":"crypto-policies",
-      "version":"20260216-1.git0e54016.el10_2.2",
+      "version":"20260811-1.git4dcd294.el10",
       "arch":"noarch",
-      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/crypto-policies-20260216-1.git0e54016.el10_2.2.noarch.rpm",
-      "integrity":"sha256-sNd5NXXuj+S3+a1eALs7tMSg7AY2StdZml3h7hpD9yk=",
+      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/crypto-policies-20260811-1.git4dcd294.el10.noarch.rpm",
+      "integrity":"sha256-mRFJSyObRiK6cJhQAazJWI6XoTAXghThyP1vPvDAa1g=",
       "pre_install_script":true,
       "post_install_script":true
     },
@@ -123,31 +123,31 @@
     },
     {
       "name":"libacl",
-      "version":"2.4.0-1.el10_2",
+      "version":"2.4.0-2.el10",
       "arch":"x86_64",
-      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/libacl-2.4.0-1.el10_2.x86_64.rpm",
-      "integrity":"sha256-YRJUoOOE6a\/DFub7vU2FWGA3XMo\/xz6OSsqt88LhVkQ="
+      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/libacl-2.4.0-2.el10.x86_64.rpm",
+      "integrity":"sha256-G6hopPfUX8PXBqguShhH2UMQF73JZHI3xds7xE9X2mY="
     },
     {
       "name":"libattr",
-      "version":"2.6.0-1.el10_2",
+      "version":"2.6.0-2.el10",
       "arch":"x86_64",
-      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/libattr-2.6.0-1.el10_2.x86_64.rpm",
-      "integrity":"sha256-8JbHEGrNLyzEmim4R2M6rupy2\/kDAQ+5wrvkbvsmp+c="
+      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/libattr-2.6.0-2.el10.x86_64.rpm",
+      "integrity":"sha256-d+glBJX4nMgcmx8ZoX6oZExuClbJb21JBg3LCY7JFzM="
     },
     {
       "name":"libcap-ng",
-      "version":"0.8.4-6.el10",
+      "version":"0.9.3-2.el10",
       "arch":"x86_64",
-      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/libcap-ng-0.8.4-6.el10.x86_64.rpm",
-      "integrity":"sha256-fREmvMJ9pzyYcXto9TIsqp32v11TbxuhAtuMr7PFt0E="
+      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/libcap-ng-0.9.3-2.el10.x86_64.rpm",
+      "integrity":"sha256-0nJoQMbYZLXGpwh75yOnYZHMsVCW1MQkvaSR1jLy2k0="
     },
     {
       "name":"audit-libs",
-      "version":"4.0.3-5.0.1.el10",
+      "version":"4.2.1-3.0.1.el10",
       "arch":"x86_64",
-      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/audit-libs-4.0.3-5.0.1.el10.x86_64.rpm",
-      "integrity":"sha256-E4hcSfDZwU9OXKGwxT69nQH1qGfZ7LeqAEnN61Qzo28="
+      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/audit-libs-4.2.1-3.0.1.el10.x86_64.rpm",
+      "integrity":"sha256-5hF1FD4z+Tw2rslo5t7Wp9jcM5OVCW\/xaAmkC2RZ4Zw="
     },
     {
       "name":"libeconf",
@@ -165,10 +165,10 @@
     },
     {
       "name":"libsepol",
-      "version":"3.10-1.el10",
+      "version":"3.11-2.el10",
       "arch":"x86_64",
-      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/libsepol-3.10-1.el10.x86_64.rpm",
-      "integrity":"sha256-KuqUJcVASN0r\/K+Fg2WUrUCPufFBysjavZguhIFeBfY="
+      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/libsepol-3.11-2.el10.x86_64.rpm",
+      "integrity":"sha256-CbWMaL7XQxiw6OjOV28lpA410ysK1DdeDNlIDlY8xLk="
     },
     {
       "name":"libtasn1",
@@ -195,10 +195,10 @@
     },
     {
       "name":"oraclelinux-release",
-      "version":"10:10.2-1.0.6.el10",
+      "version":"10:10.3-1.0.4.el10",
       "arch":"x86_64",
-      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/oraclelinux-release-10.2-1.0.6.el10.x86_64.rpm",
-      "integrity":"sha256-MM9x1Qrnyt6dJZ9u7H3uWly\/57gkRNqBDOFTwUAjxVI="
+      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/oraclelinux-release-10.3-1.0.4.el10.x86_64.rpm",
+      "integrity":"sha256-JSzrvtfrnL\/RMmPueYtnOMWB\/QYTQjktSIhxKGnxZvs="
     },
     {
       "name":"setup",
@@ -210,26 +210,26 @@
     },
     {
       "name":"glibc-common",
-      "version":"2.39-145.0.1.el10_2",
+      "version":"2.39-147.0.1.el10_3",
       "arch":"x86_64",
-      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/glibc-common-2.39-145.0.1.el10_2.x86_64.rpm",
-      "integrity":"sha256-ajkoyh0PTCH3wJaGoAsxG1w3dfXaCsfp8BSSg0\/YFdc="
+      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/glibc-common-2.39-147.0.1.el10_3.x86_64.rpm",
+      "integrity":"sha256-OZwLAyuGiO\/Z\/4ggVpL1XmApijHi3GOQizga+puiuL0="
     },
     {
       "name":"glibc",
-      "version":"2.39-145.0.1.el10_2",
+      "version":"2.39-147.0.1.el10_3",
       "arch":"x86_64",
-      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/glibc-2.39-145.0.1.el10_2.x86_64.rpm",
-      "integrity":"sha256-vxDsqtJfixdUr\/Z\/+0iJ7ppZzFqmCklSrWtqaxJW3nM=",
+      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/glibc-2.39-147.0.1.el10_3.x86_64.rpm",
+      "integrity":"sha256-WT0qPcUJmwkLh8PsSpvoPkk6ParWZV7NbGBQpWzF\/d0=",
       "pre_install_script":true,
       "post_install_script":true
     },
     {
       "name":"glibc-minimal-langpack",
-      "version":"2.39-145.0.1.el10_2",
+      "version":"2.39-147.0.1.el10_3",
       "arch":"x86_64",
-      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/glibc-minimal-langpack-2.39-145.0.1.el10_2.x86_64.rpm",
-      "integrity":"sha256-m4Cd4gdq04civQsygTblERcjU9OIIhyZEOydBs5JEt8="
+      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/glibc-minimal-langpack-2.39-147.0.1.el10_3.x86_64.rpm",
+      "integrity":"sha256-nXZe3cQ9DTy\/Mf+btqr9fm2RwOAEVe1KfskfA22C2p4="
     },
     {
       "name":"p11-kit",
@@ -248,10 +248,10 @@
     },
     {
       "name":"pam-libs",
-      "version":"1.6.1-9.el10_2.1",
+      "version":"1.6.1-11.el10",
       "arch":"x86_64",
-      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/pam-libs-1.6.1-9.el10_2.1.x86_64.rpm",
-      "integrity":"sha256-iBE7z\/Ql5edrLFUQFhovbEsokaBPRapE42BBWjdd8SM="
+      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/pam-libs-1.6.1-11.el10.x86_64.rpm",
+      "integrity":"sha256-6NmlElBV\/cA1w+aeVmL+qm++fr6cVuX0dSCs6Dqghe4="
     },
     {
       "name":"libcap",
@@ -277,10 +277,10 @@
     },
     {
       "name":"libselinux",
-      "version":"3.10-1.el10",
+      "version":"3.11-2.el10",
       "arch":"x86_64",
-      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/libselinux-3.10-1.el10.x86_64.rpm",
-      "integrity":"sha256-gPUOUvzEN7UbGfYGh8XzrFFhHiXFPdbT8qV6\/qz5cq0="
+      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/libselinux-3.11-2.el10.x86_64.rpm",
+      "integrity":"sha256-BDiI9ThERCuJEWt8GNB3wgJ0PzynYlh8zAQePIsZ0ck="
     },
     {
       "name":"findutils",
@@ -315,10 +315,10 @@
     },
     {
       "name":"coreutils",
-      "version":"9.5-8.0.1.el10_2.1",
+      "version":"9.5-14.0.1.el10_3",
       "arch":"x86_64",
-      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/coreutils-9.5-8.0.1.el10_2.1.x86_64.rpm",
-      "integrity":"sha256-sPn7VbEVfmERjvyHKJwfokV2rEhjGMNR3cIvv2+i\/Vo="
+      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/coreutils-9.5-14.0.1.el10_3.x86_64.rpm",
+      "integrity":"sha256-0Emgbt4xSGU9ivGqfYRXif2OGsQJ6\/5XZajmK3WMBCQ="
     },
     {
       "name":"openssl-fips-provider-so",
@@ -336,10 +336,10 @@
     },
     {
       "name":"openssl-libs",
-      "version":"1:3.5.8-2.0.1.el10_2",
+      "version":"1:3.5.9-1.0.1.el10_3",
       "arch":"x86_64",
-      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/openssl-libs-3.5.8-2.0.1.el10_2.x86_64.rpm",
-      "integrity":"sha256-bp0Vuk2ObUvhBt1RsEaqjyRXHa81\/C9fbw+XdtT8Wwg="
+      "url":"https:\/\/yum.oracle.com\/repo\/OracleLinux\/OL10\/baseos\/latest\/x86_64\/getPackage\/openssl-libs-3.5.9-1.0.1.el10_3.x86_64.rpm",
+      "integrity":"sha256-SsuZa7VbofrlS2ypDIaA0i6g24XtehFErzKgopn6uPk="
     }
   ]
 }
