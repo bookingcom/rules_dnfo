@@ -4,7 +4,7 @@ contents:
   repositories:
     - id: baseos
       name: BaseOS
-      baseurl: https://yum.oracle.com/repo/OracleLinux/OL10/baseos/latest/$basearch/
+      baseurl: https://yum.oracle.com/repo/OracleLinux/OL10/3/baseos/base/$basearch/
       gpgcheck: 1
       gpgkey: https://yum.oracle.com/RPM-GPG-KEY-oracle-ol10
   packages:
