@@ -798,7 +798,7 @@ def dnfo_image(
                     base_rpmdb = arch_base_rpmdb,
                     config = ":" + name + "_" + a + "_dnf_config",
                     packages = packages,
-                    tags = ["no-remote-cache", "no-remote-exec", "requires-network"],
+                    tags = ["no-cache", "no-remote-cache", "no-remote-exec", "requires-network"],
                     visibility = ["//visibility:private"],
                 )
 
@@ -806,7 +806,7 @@ def dnfo_image(
                     name = name + "." + a + ".lock",
                     in_file = ":" + name + "_" + a + "_generated_lock",
                     out_file = arch_lockfile_name,
-                    tags = ["no-remote-cache", "no-remote-exec", "requires-network"],
+                    tags = ["no-cache", "no-remote-cache", "no-remote-exec", "requires-network"],
                     visibility = visibility,
                 )
                 arch_lock_targets.append(":" + name + "." + a + ".lock")
@@ -874,7 +874,7 @@ def dnfo_image(
                 base_rpmdb = base_rpmdb,
                 config = ":" + name + "_dnf_config",
                 packages = packages,
-                tags = ["no-remote-cache", "no-remote-exec", "requires-network"],
+                tags = ["no-cache", "no-remote-cache", "no-remote-exec", "requires-network"],
                 visibility = ["//visibility:private"],
             )
 
@@ -882,7 +882,7 @@ def dnfo_image(
                 name = name + ".lock",
                 in_file = ":" + name + "_generated_lock",
                 out_file = lockfile_name,
-                tags = ["no-remote-cache", "no-remote-exec", "requires-network"],
+                tags = ["no-cache", "no-remote-cache", "no-remote-exec", "requires-network"],
                 visibility = visibility,
             )
 
