@@ -34,6 +34,7 @@ jobs:
             echo "common:buildbuddy --bes_results_url=https://${BUILDBUDDY_ENDPOINT}/invocation/"
             echo "common:buildbuddy --remote_cache=grpcs://${BUILDBUDDY_ENDPOINT}"
             echo "common:buildbuddy --remote_header=x-buildbuddy-api-key=${BUILDBUDDY_API_KEY}"
+            echo "common:buildbuddy --bes_header=x-buildbuddy-api-key=${BUILDBUDDY_API_KEY}"
           } > .bazelrc.user
       - name: Build
         run: bazel --bazelrc=.github/workflows/ci.bazelrc build //...
