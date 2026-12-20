@@ -3,5 +3,20 @@
   "extends": [
     "config:recommended",
     "helpers:pinGitHubActionDigests"
+  ],
+  "packageRules": [
+    {
+      "matchManagers": [
+        "bazel-module"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch",
+        "pin",
+        "digest"
+      ],
+      "groupName": "bzlmod non-major dependencies",
+      "groupSlug": "bzlmod-non-major"
+    }
   ]
 }
