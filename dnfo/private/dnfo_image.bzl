@@ -132,7 +132,7 @@ def _create_image_manifest(
             env = env,
             visibility = visibility,
             tags = ["manual"],
-            **manifest_kwargs
+            **manifest_kwargs,
         )
         image_flatten(
             name = target_name,
@@ -149,7 +149,7 @@ def _create_image_manifest(
                 name = target_name + "_dnfo_unflattened",
                 layers = layers,
                 visibility = ["//visibility:private"],
-                **intermediate_kwargs
+                **intermediate_kwargs,
             )
             image_flatten(
                 name = target_name + "_dnfo_flattened",
@@ -173,7 +173,7 @@ def _create_image_manifest(
             env = env,
             visibility = visibility,
             tags = ["manual"],
-            **manifest_kwargs
+            **manifest_kwargs,
         )
         manifest_kwargs["base"] = base
         image_manifest(
@@ -184,7 +184,7 @@ def _create_image_manifest(
             working_dir = working_dir,
             env = env,
             visibility = visibility,
-            **manifest_kwargs
+            **manifest_kwargs,
         )
     else:
         if base:
@@ -197,7 +197,7 @@ def _create_image_manifest(
             working_dir = working_dir,
             env = env,
             visibility = visibility,
-            **manifest_kwargs
+            **manifest_kwargs,
         )
 
 def _process_certificates(name, certificates, packages, user_file_paths):
@@ -789,7 +789,7 @@ def dnfo_image(
                     releasever = releasever,
                     repo_configs = arch_repo_configs,
                     visibility = ["//visibility:private"],
-                    **dnf_config_kwargs
+                    **dnf_config_kwargs,
                 )
 
                 rpm_lock(
@@ -865,7 +865,7 @@ def dnfo_image(
                 releasever = releasever,
                 repo_configs = single_repo_configs,
                 visibility = ["//visibility:private"],
-                **dnf_config_kwargs
+                **dnf_config_kwargs,
             )
 
             rpm_lock(
@@ -1044,7 +1044,7 @@ def dnfo_image(
         linux_skeleton(
             name = name + "_skeleton",
             visibility = ["//visibility:private"],
-            **linux_skeleton_kwargs
+            **linux_skeleton_kwargs,
         )
         base_layer_srcs.append(":" + name + "_skeleton")
     elif extra_directories:
@@ -1221,7 +1221,7 @@ def dnfo_image(
             java_keystore = parsed_certs["java_keystore_enabled"],
             java_keystore_path = parsed_certs["java_keystore_path"],
             visibility = ["//visibility:private"],
-            **trust_store_kwargs
+            **trust_store_kwargs,
         )
         base_layer_srcs.append(":" + name + "_trust_store")
 
@@ -1333,7 +1333,7 @@ def dnfo_image(
             srcs = files_srcs,
             file_metadata = files_metadata,
             visibility = ["//visibility:private"],
-            **image_layer_kwargs
+            **image_layer_kwargs,
         )
         files_layer_label = ":" + name + "_files_layer"
 
@@ -1370,7 +1370,7 @@ def dnfo_image(
                     gpgcheck = gpgcheck and bool(valid_keyrings),
                     gpgkeys = valid_keyrings,
                     visibility = ["//visibility:private"],
-                    **rpm_layer_kwargs
+                    **rpm_layer_kwargs,
                 )
 
                 layer_from_tar(
@@ -1441,7 +1441,7 @@ def dnfo_image(
             name = name,
             manifests = manifest_labels,
             visibility = visibility,
-            **index_kwargs
+            **index_kwargs,
         )
 
         sbom(
@@ -1469,7 +1469,7 @@ def dnfo_image(
                 manifests = [":" + name + "_" + a + "_unflattened" for a in resolved_archs],
                 visibility = visibility,
                 tags = ["manual"],
-                **index_kwargs
+                **index_kwargs,
             )
 
         load_tag = tag if tag else (name + ":latest")
@@ -1504,7 +1504,7 @@ def dnfo_image(
             gpgcheck = gpgcheck and bool(valid_keyrings),
             gpgkeys = valid_keyrings,
             visibility = ["//visibility:private"],
-            **rpm_layer_kwargs
+            **rpm_layer_kwargs,
         )
 
         layer_from_tar(
